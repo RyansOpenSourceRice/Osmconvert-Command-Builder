@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This project is archived.**
+>
+> Reason: attention to Ada libraries and a lack of need for this tool.
+>
+> This repository will be deleted after 2035-01-01 at 00:00 Eastern Time (05:00 UTC).
+
 # OSMConvert Command Builder
 
 🗺️ A modern, intuitive web-based GUI tool for generating [osmconvert](https://wiki.openstreetmap.org/wiki/Osmconvert) commands with ease.
